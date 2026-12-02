@@ -15,11 +15,11 @@
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
   ],
   "source_count": 13,
-  "extracted_count": 2189,
-  "output_count": 2187,
+  "extracted_count": 2237,
+  "output_count": 2236,
   "check_mode": "syntax",
-  "check_count": 2189,
-  "failed_count": 2,
+  "check_count": 2237,
+  "failed_count": 1,
   "split_size": 2000,
   "split_files": [
     "chunks/sub-001.txt",
@@ -34,12 +34,6 @@
       "ok": false,
       "mode": "syntax",
       "reason": "invalid vmess json"
-    },
-    {
-      "link": "hysteria2://8dOHZ13sx33R1/PQbhTK/w%3D%3D@34.24.25.1:443?insecure=1&sni=bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%2042.5MB%2Fs",
-      "ok": false,
-      "mode": "syntax",
-      "reason": "missing or invalid user/host/port"
     }
   ]
 }
