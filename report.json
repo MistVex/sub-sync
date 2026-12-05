@@ -15,10 +15,10 @@
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
   ],
   "source_count": 13,
-  "extracted_count": 1869,
-  "output_count": 1868,
+  "extracted_count": 1685,
+  "output_count": 1684,
   "check_mode": "syntax",
-  "check_count": 1869,
+  "check_count": 1685,
   "failed_count": 1,
   "split_size": 2000,
   "split_files": [
