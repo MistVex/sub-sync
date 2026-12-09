@@ -15,14 +15,15 @@
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
   ],
   "source_count": 13,
-  "extracted_count": 1922,
-  "output_count": 1921,
+  "extracted_count": 2013,
+  "output_count": 2012,
   "check_mode": "syntax",
-  "check_count": 1922,
+  "check_count": 2013,
   "failed_count": 1,
   "split_size": 2000,
   "split_files": [
-    "chunks/sub-001.txt"
+    "chunks/sub-001.txt",
+    "chunks/sub-002.txt"
   ],
   "errors": [
     "failed to fetch https://nodes.udptoos.com/subscriptions/base64.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nodes.udptoos.com'. (_ssl.c:1018)>"
