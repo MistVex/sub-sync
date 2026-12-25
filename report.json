@@ -15,11 +15,11 @@
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
   ],
   "source_count": 13,
-  "extracted_count": 7269,
-  "output_count": 7266,
+  "extracted_count": 7703,
+  "output_count": 7701,
   "check_mode": "syntax",
-  "check_count": 7269,
-  "failed_count": 3,
+  "check_count": 7703,
+  "failed_count": 2,
   "split_size": 2000,
   "split_files": [
     "chunks/sub-001.txt",
@@ -36,13 +36,7 @@
       "reason": "invalid vmess json"
     },
     {
-      "link": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000,33000-39000?insecure=1&sni=hy1.kipfel.dev#%E5%B7%B4%E8%A5%BF%20BRA",
-      "ok": false,
-      "mode": "syntax",
-      "reason": "missing or invalid user/host/port"
-    },
-    {
-      "link": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy0.kipfel.dev:33000,33000-39000?insecure=1&sni=hy0.kipfel.dev#%F0%9F%87%B9%F0%9F%87%AD%20%E6%B3%B0%E5%9B%BD%20501",
+      "link": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000,33000-39000?insecure=1&sni=hy2.kipfel.dev#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20537",
       "ok": false,
       "mode": "syntax",
       "reason": "missing or invalid user/host/port"
