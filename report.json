@@ -15,19 +15,21 @@
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
   ],
   "source_count": 13,
-  "extracted_count": 7593,
-  "output_count": 7592,
+  "extracted_count": 2455,
+  "output_count": 2454,
   "check_mode": "syntax",
-  "check_count": 7593,
+  "check_count": 2455,
   "failed_count": 1,
   "split_size": 2000,
   "split_files": [
     "chunks/sub-001.txt",
-    "chunks/sub-002.txt",
-    "chunks/sub-003.txt",
-    "chunks/sub-004.txt"
+    "chunks/sub-002.txt"
   ],
-  "errors": [],
+  "errors": [
+    "failed to fetch https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt: HTTP Error 503: Backend.max_conn reached",
+    "failed to fetch https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt: HTTP Error 503: Backend.max_conn reached",
+    "failed to fetch https://raw.githubusercontent.com/yafeisun/v2raynode/refs/heads/main/result/nodetotal.txt: HTTP Error 503: Backend.max_conn reached"
+  ],
   "checks": [
     {
       "link": "vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiIiwiaWQiOiJiYTExMTZlMi04YzJmLTRlM2QtOGU1MC1jOTU0MzYwY2Y5NzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4er8J+Ht0BGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOWlycWswcGFha2N4MTl2@51.83.61.102:8080#🌐服务器50",
